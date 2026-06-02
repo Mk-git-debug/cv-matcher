@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/mohdk/dev/cv-matcher/mlruns/376417832203049332/2724aaf0c9244f818c88ca18475fb993/artifacts
+end_time: 1780233389690
+entry_point_name: ''
+experiment_id: '376417832203049332'
+lifecycle_stage: active
+run_id: 2724aaf0c9244f818c88ca18475fb993
+run_name: clean-dog-927
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780233266617
+status: 3
+tags: []
+user_id: mohdk
